@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Love Quiz 💗</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #fff0f5;
+      padding: 20px;
+    }
+    h1 {
+      color: #cc0077;
+    }
+    .question {
+      background: #fff;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .question p {
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+    .options {
+      list-style: none;
+      padding: 0;
+    }
+    .options li {
+      margin-bottom: 8px;
+    }
+    .feedback {
+      margin-top: 10px;
+      font-style: italic;
+      color: #cc0066;
+    }
+    input[type="radio"] {
+      margin-right: 6px;
+    }
+    input[disabled] + label {
+      color: #aaa;
+    }
+    #final-message {
+      display: none;
+      background: #ffe0f0;
+      border: 2px solid #cc0077;
+      border-radius: 14px;
+      padding: 20px;
+      font-size: 1.2em;
+      color: #660033;
+      font-weight: bold;
+      text-align: center;
+      margin-top: 30px;
+      box-shadow: 0 2px 10px rgba(204, 0, 102, 0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🩷 Our Love Quiz 🩷</h1>
+
+  <!-- Question 1 -->
+  <div class="question" id="q1">
+    <p>First time I felt something for you was…</p>
+    <ul class="options">
+      <li><input type="radio" name="q1" value="The way you looked at me"> The way you looked at me</li>
+      <li><input type="radio" name="q1" value="Your voice"> Your voice</li>
+      <li><input type="radio" name="q1" value="The jokes"> The jokes</li>
+      <li><input type="radio" name="q1" value="The first date"> The first date</li>
+    </ul>
+    <p class="feedback"></p>
+  </div>
+
+  <!-- Question 2 -->
+  <div class="question" id="q2">
+    <p>Awal 3tiraf direct kan binatna wach kan</p>
+    <ul class="options">
+      <li><input type="radio" name="q2" value="Écrit"> Écrit</li>
+      <li><input type="radio" name="q2" value="Oral"> Oral</li>
+    </ul>
+    <p class="feedback"></p>
+  </div>
+
+  <!-- Question 3 -->
+  <div class="question" id="q3">
+    <p>When you’re fâché, chno n9olak باش twalli tdhak?</p>
+    <ul class="options">
+      <li><input type="radio" name="q3" value="Kanbghik"> Kanbghik</li>
+      <li><input type="radio" name="q3" value="Nti zwina"> Nti zwina</li>
+      <li><input type="radio" name="q3" value="Knchuf 3inik"> Knchuf 3inik</li>
+      <li><input type="radio" name="q3" value="Tgoulli sm7ili"> Tgoulli sm7ili</li>
+    </ul>
+    <p class="feedback"></p>
+  </div>
+
+  <!-- Question 4 -->
+  <div class="question" id="q4">
+    <p>Li kaytbdlk mood instantly?</p>
+    <ul class="options">
+      <li><input type="radio" name="q4" value="Kiss"> Kiss</li>
+      <li><input type="radio" name="q4" value="Cooking"> Cooking</li>
+      <li><input type="radio" name="q4" value="Music"> Music</li>
+      <li><input type="radio" name="q4" value="Massage"> Massage</li>
+    </ul>
+    <p class="feedback"></p>
+  </div>
+
+  <!-- Question 5 -->
+  <div class="question" id="q5">
+    <p>Wach kanbghik f…?</p>
+    <ul class="options">
+      <li><input type="radio" name="q5" value="Fch kn9isek"> Fch kn9isek</li>
+      <li><input type="radio" name="q5" value="Knchuf 3inik"> Knchuf 3inik</li>
+      <li><input type="radio" name="q5" value="Knfaker fik"> Knfaker fik</li>
+      <li><input type="radio" name="q5" value="Mn lyoum lwl"> Mn lyoum lwl</li>
+    </ul>
+    <p class="feedback"></p>
+  </div>
+
+  <!-- Question 6 -->
+  <div class="question" id="q6">
+    <p>How I feel safe around you?</p>
+    <ul class="options">
+      <li><input type="radio" name="q6" value="Touch my hair"> Touch my hair</li>
+      <li><input type="radio" name="q6" value="N3as hdak w ydi f ydik"> N3as hdak w ydi f ydik</li>
+      <li><input type="radio" name="q6" value="Hold my hands"> Hold my hands</li>
+      <li><input type="radio" name="q6" value="Tedwi m3aya w tsuportini"> Tedwi m3aya w tsuportini</li>
+    </ul>
+    <p class="feedback"></p>
+  </div>
+
+  <!-- Question 7 -->
+  <div class="question" id="q7">
+    <p>فين كان أول بلاصة حسيت فيها بالأمان فحضني؟</p>
+    <ul class="options">
+      <li><input type="radio" name="q7" value="ف الدار"> ف الدار</li>
+      <li><input type="radio" name="q7" value="ف البارك"> ف البارك</li>
+      <li><input type="radio" name="q7" value="ف القهوة"> ف القهوة</li>
+      <li><input type="radio" name="q7" value="ف السيارة"> ف السيارة</li>
+    </ul>
+    <p class="feedback"></p>
+  </div>
+
+  <!-- Question 8 -->
+  <div class="question" id="q8">
+    <p>وقتاش بديتي تحس براسك كتحتاجني؟</p>
+    <ul class="options">
+      <li><input type="radio" name="q8" value="من النهار الأول"> من النهار الأول</li>
+      <li><input type="radio" name="q8" value="مني نكون بعيد"> مني نكون بعيد</li>
+      <li><input type="radio" name="q8" value="مني كتغضب عليا"> مني كتغضب عليا</li>
+      <li><input type="radio" name="q8" value="مني كنضحك"> مني كنضحك</li>
+    </ul>
+    <p class="feedback"></p>
+  </div>
+
+  <!-- Question 9 -->
+  <div class="question" id="q9">
+    <p>واش كتحس بالأمان معايا؟</p>
+    <ul class="options">
+      <li><input type="radio" name="q9" value="دايما"> دايما</li>
+      <li><input type="radio" name="q9" value="ف بعض الأوقات"> ف بعض الأوقات</li>
+      <li><input type="radio" name="q9" value="غير ف المناسبات"> غير ف المناسبات</li>
+      <li><input type="radio" name="q9" value="لا"> لا</li>
+    </ul>
+    <p class="feedback"></p>
+  </div>
+
+  <!-- Question 10 -->
+  <div class="question" id="q10">
+    <p>شنو أول كلمة كتخطر ليك مني كتسمع اسمي؟</p>
+    <ul class="options">
+      <li><input type="radio" name="q10" value="حبي"> حبي</li>
+      <li><input type="radio" name="q10" value="غالي"> غالي</li>
+      <li><input type="radio" name="q10" value="عمري"> عمري</li>
+      <li><input type="radio" name="q10" value="روحي"> روحي</li>
+    </ul>
+    <p class="feedback"></p>
+  </div>
+
+  <!-- Final message after all answered -->
+  <div id="final-message">
+    Amaaaaniiiiiii I love u so much 🥺💗<br>
+    Ur eyes, ur personality, ur manhood, ur responsibility,<br>
+    when ur my adult man… when ur my little baby habibyy🍼🐥,<br>
+    when ur happy, ur mad… I’m just obsessed and obsessed and obsessed 💘💘💘<br>
+    Ghzali kbiiiiidti ♥️🥺 Allah ykhalik liyaaaa yarbyyy ❤️‍🔥
+  </div>
+
+  <script>
+    const answers = {
+      q1: "The way you looked at me",
+      q2: "Écrit",
+      q3: "Knchuf 3inik",
+      q4: "Cooking",
+      q5: "Fch kn9isek",
+      q6: "N3as hdak w ydi f ydik",
+      q7: "ف الدار",
+      q8: "من النهار الأول",
+      q9: "دايما",
+      q10: "حبي"
+    };
+
+    const feedbacks = {
+      q1: {
+        "The way you looked at me": "Exactly 😍 that look changed everything!",
+        "default": "No no, it was your eyes that spoke first 😌"
+      },
+      q2: {
+        "Écrit": "Yess! I still remember that msg you sent 💌💭",
+        "default": "Noo, it was in writing first! Remember? 😢"
+      },
+      q3: {
+        "Knchuf 3inik": "Heheh always works 😚💘",
+        "default": "Try again… but you know the real one that always melts you 😏"
+      },
+      q4: {
+        "Cooking": "Oui chef 😋❤️‍🔥!",
+        "default": "Noo, food wins your heart every time 😅"
+      },
+      q5: {
+        "Fch kn9isek": "Hhhhh i know i know 😆",
+        "default": "Noo, that moment hits different 😌"
+      },
+      q6: {
+        "N3as hdak w ydi f ydik": "Yes😭 that moment hits different. I feel safe like never before 💗🫂",
+        "default": "No baby... it’s when I’m falling asleep beside you, hand in hand 😢💞"
+      },
+      q7: {
+        "ف الدار": "Exactly! That’s where we felt safe first 🏡❤️",
+        "default": "Nice try! But think about where you felt calm with me 🤗"
+      },
+      q8: {
+        "من النهار الأول": "I knew it! From the first day, love 💕",
+        "default": "Almost… but it was right from the start 🥰"
+      },
+      q9: {
+        "دايما": "Always, baby! That’s true love 🥰",
+        "default": "Hmm, sometimes but I want always! 💖"
+      },
+      q10: {
+        "حبي": "My love! That’s what you mean to me 🥺❤️",
+        "default": "Sweet answer, but ‘حبي’ is the real one 💕"
+      }
+    };
+
+    function showFinalMessageIfDone() {
+      const allAnswered = Object.keys(answers).every(qid => {
+        const radios = document.querySelectorAll(`#${qid} input[type=radio]`);
+        return [...radios].some(r => r.checked);
+      });
+
+      if (allAnswered) {
+        document.getElementById("final-message").style.display = "block";
+      }
+    }
+
+    document.querySelectorAll(".question").forEach(question => {
+      const qid = question.id;
+      const radios = question.querySelectorAll("input[type=radio]");
+      radios.forEach(radio => {
+        radio.addEventListener("change", () => {
+          radios.forEach(r => r.disabled = true);
+          const selected = radio.value;
+          const correct = answers[qid];
+          const feedback = feedbacks[qid];
+          const feedbackText = feedback[selected] || feedback["default"];
+          question.querySelector(".feedback").textContent = feedbackText;
+
+          showFinalMessageIfDone();
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
